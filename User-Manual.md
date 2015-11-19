@@ -25,9 +25,7 @@
 
 3.D. Stats
 
-4.. Tutorial
-
-5.. Glossary
+4.. Glossary
 
 #1. Installation
 Important: Make sure that your installation device has the proper amount of RAM to install the program. This program also uses a Java RE.
@@ -51,12 +49,12 @@ Clicking this button will open another window that will display the BlackJack 10
 
 For more details, please refer to the Gameplay part of the User Manual.
 
-##2.B. Learn
+##2.B. Tutorial
 Click this button if you wish to play through a tutorial on how to properly play the game of blackjack.
 
 Clicking this button will open another window that will display the BlackJack 101 game table and will teach you step-by-step on how to play casino-style blackjack.
 
-For more information, please refer to the Tutorial part of the User Manual.
+The tutorial will lead you through several example hands that will help you understand rules and concepts of casino blackjack and will also give advise on what to do and why you should do it in certain situations that would occur while playing the game.
 
 ##2.C. Credits
 Click this button to view all contributing members that helped in the creation of this project.
@@ -91,12 +89,7 @@ More rules are explained in the actual game tutorial. Also see glossary for defi
 ##3.D. Stats
 There will be a statistics table that will display certain stats that will aid the user while playing the game. These stats include: Probability to busting (on next hit) and Assumed dealer total.
 
-#4. Tutorial
-By clicking on this button in the main menu, you be redirected to a GUI of the programs blackjack table. 
-
-The tutorial will lead you through several example hands that will help you understand rules and concepts of casino blackjack and will also give advise on what to do and why you should do it in certain situations that would occur while playing the game.
-
-#5. Glossary
+#4. Glossary
 *AI*: noun; the power of a machine to copy intelligent human behavior
 
 *Blackjack*: noun; First two cards are an ace and a ten-valued card.
