@@ -3,9 +3,9 @@
 
 ##Table of Contents
 
-1. Installation
+1.. Installation
 
-2. Main Menu
+2.. Main Menu
 
 2.A. Play Game
 
@@ -15,7 +15,7 @@
 
 2.D. Help
 
-3. Gameplay
+3.. Gameplay
 
 3.A. Interface
 
@@ -25,9 +25,9 @@
 
 3.D. Stats
 
-4. Tutorial
+4.. Tutorial
 
-5. Glossary
+5.. Glossary
 
 #1. Installation
 Important: Make sure that your installation device has the proper amount of RAM to install the program. This program also uses a Java RE.
@@ -66,16 +66,23 @@ Click this button to view any other information regarding the project.
 
 #3. Gameplay
 ##3.A. Interface
-Table - This is where the blackjack game will be played
+**Table** - This is where the cards will be dealt and where blackjack game will be played. 
 
-Bank - This shows how much total money you have in your bank. Once you run out of money in your bank, you lose.
+**Bank** - This shows how much total money you have in your bank. Once you run out of money in your bank, you lose.
 
-Dealer - The dealer is the one who deals out the cards for play and also the one that all players play against.
+**Dealer** - The dealer is the one who deals out the cards for play and also the one that all players play against. This will be a fully automated AI that will function according to the player.
 
-Player - Plays the game of blackjack against the dealer.
+**Player** - Plays the game of blackjack against the dealer.
+
+**Shoe** - This is where all cards will be shuffled and dealt from.
 
 ##3.B. Buttons
-Bet - Pressing the 5, 10, or 25 button will increase your bet, for the next played hand,by whichever button was selected. You can also bet a custom amount by inserting any amount in the text box provided(as long as you have enough money in your bank) 
+**Bet** - Pressing the 5, 10, or 25 button will increase your bet, for the next played hand,by whichever button was selected. You can also bet a custom amount by inserting any amount in the text box provided(as long as you have enough money in your bank) 
+
+**Playing Buttons**
+There will be two functioning buttons: Hit and Stand.
+
+Our development team will work on the Split and Double down features in later versions.
 
 ##3.C. Rules
 Game rules are like standard casino blackjack. Try to beat the dealer by having the total amount of your hand be more than the dealer’s total amount. Any hand amount that exceeds 21 will be counted as a bust, and any hand has the ability to Split or Double down (given the correct Circumstances) One unique feature is that it will always be assumed that there are the same amount of every card in the deck at all times, even after dealing out cards. 
