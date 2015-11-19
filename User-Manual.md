@@ -44,14 +44,14 @@ Installation Instructions:
 
 
 #2. Main Menu
-##3.A. Play Game
+##2.A. Play Game
 Click this button if you wish to play the blackjack game by itself.
 
 Clicking this button will open another window that will display the BlackJack 101 game table where you will be able to play regular, casino-style blackjack. 
 
 For more details, please refer to the Gameplay part of the User Manual.
 
-##3.B. Learn
+##2.B. Learn
 Click this button if you wish to play through a tutorial on how to properly play the game of blackjack.
 
 Clicking this button will open another window that will display the BlackJack 101 game table and will teach you step-by-step on how to play casino-style blackjack.
