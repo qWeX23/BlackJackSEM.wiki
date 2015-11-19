@@ -9,7 +9,7 @@
 
 2.A. Play Game
 
-2.B. Learn
+2.B. Tutorial
 
 2.C. Credits
 
